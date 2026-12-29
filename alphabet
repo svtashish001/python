@@ -1,0 +1,12 @@
+# Program to check if a character is an alphabet
+
+char = input("Enter a character: ")
+
+# Ensure only a single character is processed
+if len(char) != 1:
+    print("Please enter exactly one character.")
+else:
+    if char.isalpha():
+        print(f"'{char}' is an alphabet.")
+    else:
+        print(f"'{char}' is not an alphabet.")
